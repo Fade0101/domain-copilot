@@ -47,12 +47,6 @@ the local embedding/reranking models. Prepare this once before a live demo.
 Subsequent starts reuse the image, model cache and database. This setup uses Groq
 for chat and does not download an Ollama chat model.
 
-## Assessment Variant: D0T7
-
-| Axis | Formula | Computation | Result |
-| ---- | ------- | ----------- | ------ |
-| Domain | (last two National ID digits) mod 7 | `91 mod 7 = 0` | **D0 — Healthcare** |
-| Twist | (sum of all National ID digits) mod 8 | `31 mod 8 = 7` | **T7 — Async Long-Running Jobs** |
 
 ## Architecture
 
